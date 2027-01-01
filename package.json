@@ -1,0 +1,49 @@
+{
+  "name": "beacongate",
+  "version": "0.1.0",
+  "description": "Zero-LLM telemetry beacon privacy auditor, CNAME-cloak and tracking-proxy uncloaker, HAR/pixel payload forensics engine, and local sink verifier for AI apps and web clients.",
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "beacongate": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "SKILL.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsc",
+    "start": "node dist/cli.js",
+    "test": "npm run build && tsc -p tsconfig.test.json && node --test dist-test/test/*.test.js"
+  },
+  "keywords": [
+    "privacy",
+    "telemetry",
+    "cname-cloaking",
+    "beacon",
+    "har",
+    "security",
+    "static-analysis",
+    "sarif",
+    "ai-agents",
+    "agent-skills",
+    "cli",
+    "typescript"
+  ],
+  "author": "md1qamar",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "typescript": "^5.8.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2"
+  }
+}
